@@ -1,0 +1,6 @@
+from qdrant_client import QdrantClient
+from app.config.settings import settings
+
+client=QdrantClient(url=settings.qdrant_url)
+collections=client.get_collections()
+print(collections)

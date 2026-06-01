@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Env
+.env
+
+# Qdrant
+qdrant_storage/
+
+# Docker
+*.pid
+
+# HuggingFace cache
+.cache/
+huggingface/
+
+# Local models
+models/
+checkpoints/
+
+# Word temp files
+~$*.docx
+
+# Streamlit cache
+.streamlit/secrets.toml
